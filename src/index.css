@@ -1,0 +1,33 @@
+:root {
+  font-family:
+    Inter,
+    system-ui,
+    sans-serif;
+  color-scheme: light;
+
+  --color-bg: #f8f5f2;
+  --color-surface: #ffffff;
+  --color-text: #221b24;
+  --color-border: #dfd6e2;
+  --color-accent: #8e6c88;
+  --color-accent-dark: #6b4e67;
+  --color-error: #b8334a;
+  --font-handwriting: 'Caveat', 'Pacifico', cursive;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  min-height: 100vh;
+}
+
+body {
+  background: #f8f5f2;
+}
