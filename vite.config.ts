@@ -12,4 +12,5 @@ export default defineConfig({
     react(),
     babel({ presets: [reactCompilerPreset()] })
   ],
+  base: '/Anti-PAL_wheel/',
 })
