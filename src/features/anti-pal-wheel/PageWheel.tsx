@@ -105,14 +105,14 @@ export default function PageWheel() {
       return;
     }
 
-    Papa.parse<string[]>(file, {
+    Papa.parse<unknown>(file, {
       skipEmptyLines: true,
-      complete(result) {
-        const values = result.data.flatMap(row =>
+      complete(result: Papa.ParseResult<unknown>) {
+        const values = result.data.flatMap((row: unknown) =>
           Array.isArray(row) ? row : [row]
         );
         const uniqueValues = normalizeBookList(
-          values.map(v => (v == null ? '' : String(v)))
+          values.map((v: unknown) => (v == null ? '' : String(v)))
         );
 
         setBooks(uniqueValues);
