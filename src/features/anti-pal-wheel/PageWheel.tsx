@@ -6,7 +6,7 @@ import Papa from 'papaparse';
 
 import { Wheel } from './components/Wheel';
 import { BooksPanel } from './components/BooksPanel';
-
+import { ZoneSoutien } from './components/ZoneSoutien'
 import './styles/PageWheel.css';
 
 const STORAGE_KEY = 'anti-pal-wheel-books';
@@ -258,6 +258,7 @@ export default function PageWheel() {
               >
                 Retirer de la roue
               </button>
+			  <ZoneSoutien />
             </div>
           )}
         </section>
